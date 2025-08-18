@@ -69,7 +69,7 @@ const Navbar = () => {
               <ul className="py-2 text-sm text-gray-700">
                 <li>
                   <Link
-                    to="/services/carpet-steam-cleaning"
+                    to="/services/carpetsteam-cleaning"
                     className="block px-4 py-2 hover:bg-[#f1f5f9] hover:text-[#4977E5]"
                   >
                     Carpet Steam Cleaning
@@ -77,16 +77,16 @@ const Navbar = () => {
                 </li>
                 <li>
                   <Link
-  to="/services/upholstery-cleaning"
-  className="block px-4 py-2 hover:bg-gray-100"
->
-  Upholstery Steam Cleaning
-</Link>
+                  to="/services/upholstery-cleaning"
+                  className="block px-4 py-2 hover:bg-gray-100"
+                  >
+                  Upholstery Steam Cleaning
+                  </Link>
 
                 </li>
                 <li>
                   <Link
-                    to="/services/mattress-steam-cleaning"
+                    to="/services/mattresssteam-cleaning"
                     className="block px-4 py-2 hover:bg-[#f1f5f9] hover:text-[#4977E5]"
                   >
                     Mattress Steam Cleaning
@@ -94,7 +94,7 @@ const Navbar = () => {
                 </li>
                 <li>
                   <Link
-                    to="/services/flood-damage-restoration"
+                    to="/services/flooddamagerestoration"
                     className="block px-4 py-2 hover:bg-[#f1f5f9] hover:text-[#4977E5]"
                   >
                     Flood Damage Restoration

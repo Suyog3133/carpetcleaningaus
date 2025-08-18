@@ -4,7 +4,6 @@ import upholsteryImg from "../assets/upholstrey.png";
 import cleancouch from "../assets/cleancouch.png";
 import upholsterybeforeafter from "../assets/upholsterybeforeafter.png";
 
-// gallery images (replace with your own images if needed)
 import gallery1 from "../assets/gallery1.jpg";
 import gallery2 from "../assets/gallery2.jpg";
 import gallery3 from "../assets/gallery3.jpg";
@@ -124,50 +123,51 @@ const UpholsteryCleaning = () => {
       </div>
 
       {/* How We Work & What We Clean Section */}
-      <div className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12">
-        {/* How We Work */}
-        <div>
-          <h2 className="text-2xl font-bold mb-6">How We Work ?</h2>
-          <ol className="space-y-6">
-            {[
-              { step: "Inspection", desc: "We check fabric type & stains." },
-              { step: "Vacuuming", desc: "Remove dust, dirt & debris." },
-              { step: "Stain & Spot Treatment", desc: "Target stubborn marks." },
-              { step: "Deep Cleaning & Sanitization", desc: "Steam or foam cleaning as per material." },
-              { step: "Drying & Grooming", desc: "Quick dry & fabric protection." },
-            ].map((item, i) => (
-              <li key={i} className="flex items-start gap-4">
-                <span className="w-8 h-8 flex items-center justify-center rounded-full bg-[#4977E5] text-white font-semibold">
-                  {i + 1}
-                </span>
-                <div>
-                  <p className="font-semibold">{item.step}</p>
-                  <p className="text-sm text-gray-600">{item.desc}</p>
-                </div>
-              </li>
-            ))}
-          </ol>
-        </div>
+<div className="max-w-6xl mx-auto px-6 py-16 grid md:grid-cols-2 gap-12 text-center">
+  {/* How We Work */}
+  <div className="mx-auto max-w-md">
+    <h2 className="text-2xl font-bold mb-6">How We Work ?</h2>
+    <ol className="space-y-6 text-left">
+      {[
+        { step: "Inspection", desc: "We check fabric type & stains." },
+        { step: "Vacuuming", desc: "Remove dust, dirt & debris." },
+        { step: "Stain & Spot Treatment", desc: "Target stubborn marks." },
+        { step: "Deep Cleaning & Sanitization", desc: "Steam or foam cleaning as per material." },
+        { step: "Drying & Grooming", desc: "Quick dry & fabric protection." },
+      ].map((item, i) => (
+        <li key={i} className="flex items-start gap-4">
+          <span className="w-8 h-8 flex items-center justify-center rounded-full bg-[#4977E5] text-white font-semibold">
+            {i + 1}
+          </span>
+          <div>
+            <p className="font-semibold">{item.step}</p>
+            <p className="text-sm text-gray-600">{item.desc}</p>
+          </div>
+        </li>
+      ))}
+    </ol>
+  </div>
 
-        {/* What We Clean */}
-        <div>
-          <h2 className="text-2xl font-bold mb-6">What We Clean ?</h2>
-          <ul className="space-y-3 text-gray-700">
-            {[
-              "Sofas & Recliners",
-              "Dining Chairs & Armchairs",
-              "Mattresses & Cushions",
-              "Office Chairs",
-              "Car Upholstery",
-              "Curtains & Drapes",
-            ].map((item, i) => (
-              <li key={i} className="flex items-start gap-2">
-                <FaCheckCircle className="text-[#4977E5] mt-1" /> {item}
-              </li>
-            ))}
-          </ul>
-        </div>
-      </div>
+  {/* What We Clean */}
+  <div className="mx-auto max-w-md">
+    <h2 className="text-2xl font-bold mb-6">What We Clean ?</h2>
+    <ul className="space-y-3 text-gray-700 text-left">
+      {[
+        "Sofas & Recliners",
+        "Dining Chairs & Armchairs",
+        "Mattresses & Cushions",
+        "Office Chairs",
+        "Car Upholstery",
+        "Curtains & Drapes",
+      ].map((item, i) => (
+        <li key={i} className="flex items-start gap-2">
+          <FaCheckCircle className="text-[#4977E5] mt-1" /> {item}
+        </li>
+      ))}
+    </ul>
+  </div>
+</div>
+
 
       {/* Image Gallery Section */}
 <div className="max-w-6xl mx-auto px-6 py-16">
@@ -189,48 +189,30 @@ const UpholsteryCleaning = () => {
 </div>
 
 
-      {/* Reviews Section */}
-<div className="bg-white py-16">
-  <div className="max-w-3xl mx-auto px-6">
-    <h2 className="text-2xl font-bold text-center mb-10">Rate Our Service</h2>
-
-    {/* Rating Form */}
-    <form className="bg-white shadow-md rounded-2xl p-6 mb-10">
-      {/* Name Input */}
-      <input
-        type="text"
-        placeholder="Your Name"
-        className="w-full border border-gray-300 rounded-xl px-4 py-2 mb-4 focus:ring-2 focus:ring-blue-400 outline-none"
-      />
-
-      {/* Star Rating */}
-      <div className="flex justify-center mb-4">
-        {[...Array(5)].map((_, i) => (
-          <FaStar
-            key={i}
-            className="cursor-pointer text-gray-300 hover:text-yellow-400 transition-colors duration-200"
-            size={30}
-          />
-        ))}
-      </div>
-
-      {/* Review Textarea */}
-      <textarea
-        placeholder="Write your review (optional)"
-        className="w-full border border-gray-300 rounded-xl px-4 py-2 mb-4 focus:ring-2 focus:ring-blue-400 outline-none"
-      />
-
-      {/* Submit Button */}
-      <button
-        type="submit"
-        className="w-full bg-blue-500 hover:bg-blue-600 text-white font-semibold py-2 rounded-xl transition-colors duration-200"
-      >
-        Submit Rating
-      </button>
-    </form>
-  </div>
-</div>
-
+      {/* Rating Form Section */}
+            <div className="py-12 bg-white">
+              <div className="max-w-3xl mx-auto px-6 text-center">
+                <h2 className="text-xl font-bold mb-6 text-gray-800">Leave a Rating</h2>
+                <form className="space-y-4">
+                  <div className="flex justify-center space-x-2">
+                    {[1, 2, 3, 4, 5].map((star) => (
+                      <FaStar key={star} className="text-gray-400 hover:text-yellow-400 cursor-pointer" />
+                    ))}
+                  </div>
+                  <textarea
+                    placeholder="Write your feedback..."
+                    className="w-full border border-gray-300 rounded-lg p-3 focus:outline-none focus:ring-2 focus:ring-[#4977E5]"
+                    rows="4"
+                  ></textarea>
+                  <button
+                    type="submit"
+                    className="bg-[#4977E5] text-white px-6 py-2 rounded-lg hover:bg-blue-600"
+                  >
+                    Submit Review
+                  </button>
+                </form>
+              </div>
+            </div>
 
       {/* CTA Section */}
       <div className="bg-[#4977E5] text-white py-16 text-center">
