@@ -5,22 +5,29 @@ import Footer from "./components/Footer";
 
 import Home from "./pages/Home";
 import Contact from "./pages/Contact";
-import About from "./pages/About"; // ✅ Import About page
+import About from "./pages/About";
+import Commercial from "./pages/Commercial"; // ✅ Import Commercial page
+import UpholsteryCleaning from "./pages/upholsterycleaning";
+
 
 function App() {
   return (
     <Router>
       <div className="min-h-screen bg-white text-gray-900">
+        {/* Navbar appears on all pages */}
         <Navbar />
 
         {/* Page Routes */}
         <Routes>
           <Route path="/" element={<Home />} />
           <Route path="/contact" element={<Contact />} />
-          <Route path="/about" element={<About />} /> {/* ✅ Added About page */}
-          {/* You can add Services, FAQ, etc. later */}
+          <Route path="/about" element={<About />} />
+          <Route path="/commercial" element={<Commercial />} /> {/* ✅ Added Commercial page */}
+          <Route path="/services/upholstery-cleaning" element={<UpholsteryCleaning />} />
+
         </Routes>
 
+        {/* Footer appears on all pages */}
         <Footer />
       </div>
     </Router>

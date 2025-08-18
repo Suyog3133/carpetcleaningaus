@@ -139,7 +139,7 @@ const Home = () => {
               Get Free Quote
             </button>
             <button className="border border-[#4977E5] text-[#4977E5] hover:bg-[#4977E5] hover:text-white px-6 py-3 rounded-full transition-all duration-200 shadow-sm hover:scale-105">
-              Book a Service
+              View Our Services
             </button>
           </div>
         </div>
@@ -712,18 +712,11 @@ const Home = () => {
         whileTap={{ scale: 0.97 }}
         className="flex items-center justify-center gap-2 bg-white text-[#5B74E7] font-semibold px-6 py-3 rounded-full shadow-lg relative overflow-hidden"
       >
-        <span>Get Free Quote</span>
-        <FiArrowRight className="ml-1" />
-      </motion.button>
-
-      <motion.button
-        whileHover={{ scale: 1.05 }}
-        whileTap={{ scale: 0.97 }}
-        className="flex items-center justify-center gap-2 border border-white text-white px-6 py-3 rounded-full font-semibold hover:bg-white hover:text-[#5B74E7] transition relative overflow-hidden"
-      >
         <span>Book Now</span>
         <FiArrowRight className="ml-1" />
       </motion.button>
+
+      
     </div>
   </motion.div>
 </div>
